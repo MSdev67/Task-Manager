@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager with Progress Tracker</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-tasks"></i> Task Manager</h1>
+            <p>Track your progress and boost productivity</p>
+        </header>
+
+        <div class="progress-section">
+            <h2><i class="fas fa-chart-line"></i> Progress Overview</h2>
+            <div class="progress-bar-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <span class="progress-text" id="progressText">0% Complete</span>
+            </div>
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-number" id="totalTasks">0</span>
+                    <span class="stat-label">Total Tasks</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="completedTasks">0</span>
+                    <span class="stat-label">Completed</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="pendingTasks">0</span>
+                    <span class="stat-label">Pending</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="task-input-section">
+            <h2><i class="fas fa-plus-circle"></i> Add New Task</h2>
+            <form id="taskForm">
+                <input type="text" id="taskInput" placeholder="What do you need to do today?" required>
+                <button type="submit"><i class="fas fa-plus"></i> Add Task</button>
+            </form>
+        </div>
+
+        <div class="task-filters">
+            <button class="filter-btn active" data-filter="all"><i class="fas fa-list"></i> All Tasks</button>
+            <button class="filter-btn" data-filter="pending"><i class="fas fa-clock"></i> Pending</button>
+            <button class="filter-btn" data-filter="completed"><i class="fas fa-check-circle"></i> Completed</button>
+        </div>
+
+        <div class="task-list-section">
+            <h2><i class="fas fa-tasks"></i> Your Tasks</h2>
+            <ul class="task-list" id="taskList">
+                <!-- Tasks will be dynamically added here -->
+            </ul>
+        </div>
+
+        <div class="motivational-quote">
+            "Productivity is never an accident. It is always the result of a commitment to excellence, intelligent planning, and focused effort." - Paul J. Meyer
+        </div>
+    </div>
+
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
